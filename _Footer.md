@@ -13,14 +13,14 @@
 ### 6. 
 
 ## 便利機能
-### 1. 
+### 1. Issues（タスク管理）
 
-### 2. 
+### 2. Projects（簡易カンバン）
 
-### 3. 
+### 3. GitHub Actions（CI/CD）
 
-### 4. 
+### 4. Code Review（レビュー機能）
 
-### 5. 
+### 5. Branch Protection（保護設定）
 
 ### 6. 
