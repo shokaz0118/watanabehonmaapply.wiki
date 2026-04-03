@@ -16,7 +16,7 @@
 ### 1. Issues（タスク管理）
 https://github.com/shokaz0118/watanabehonmaapply/issues 
 ### 2. Projects（簡易カンバン）
-
+https://github.com/shokaz0118/watanabehonmaapply/projects?query=is%3Aopen 
 ### 3. GitHub Actions（CI/CD）
 
 ### 4. Code Review（レビュー機能）
