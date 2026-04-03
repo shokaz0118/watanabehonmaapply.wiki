@@ -20,7 +20,7 @@ https://github.com/shokaz0118/watanabehonmaapply/projects?query=is%3Aopen
 ### 3. GitHub Actions（CI/CD）
 https://github.com/shokaz0118/watanabehonmaapply/actions 
 ### 4. Code Review（レビュー機能）
-
+https://github.com/shokaz0118/watanabehonmaapply/pulls 
 ### 5. Branch Protection（保護設定）
 
 ### 6. 
