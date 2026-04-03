@@ -14,7 +14,7 @@
 
 ## 便利機能
 ### 1. Issues（タスク管理）
-
+https://github.com/shokaz0118/watanabehonmaapply/issues 
 ### 2. Projects（簡易カンバン）
 
 ### 3. GitHub Actions（CI/CD）
